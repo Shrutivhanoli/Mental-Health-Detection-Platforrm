@@ -23,7 +23,7 @@ How to Use
 
 Clone the repository:
 
-git clone https://github.com/shrutiVhanoli/mental-health-platform.git
+git clone (https://github.com/Shrutivhanoli/Mental-Health-Detection-Platforrm/tree/main)
 
 
 Open index.html in your browser.
