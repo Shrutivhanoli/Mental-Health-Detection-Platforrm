@@ -1,0 +1,122 @@
+.heading
+{
+    text-align: center;
+  font-size: 40px; 
+  color: #862863;
+  text-transform: uppercase; 
+  font-family: Arial, sans-serif; 
+  margin-bottom: 20px;
+  margin-top: 50px;
+}
+
+body{
+    background-color: rgb(234, 234, 223);
+
+}
+
+  
+
+/* .intro
+{margin-left: 50px;
+    margin-right: 50px;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 150;
+    margin-top: 50px;
+    
+    padding: 10px;
+    /* height: 70px;
+    width: 1000px; */
+    /* overflow: auto;
+    background-color: rgb(234, 234, 223); */
+
+
+.intro {
+     margin-left: 5%; 
+     margin-right: 5%;
+
+    border-radius: 10px;
+    overflow: auto;
+    
+    font-size: 20px;
+     padding: 20px; 
+    background-color: rgb(228, 230, 163);
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 150;
+
+    
+}
+.btn{
+    color: white;
+     background-color:rgb(44, 124, 151); 
+    /* background-color:  #dbcdf0;; */
+    font-size: 23px;
+    width: 190px;
+    height: 70px;
+    text-align: center;
+    margin-left: 45%;
+    border:  solid darkgreen 1px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.btn:hover{
+    color: white;
+    background-color:rgb(63, 178, 217); 
+    cursor: pointer;
+}
+
+  
+
+
+.container {
+    margin-bottom: 20px;
+}
+
+.box {
+    padding: 20px; 
+    box-sizing: border-box; 
+    border-radius: 15px; 
+    position: relative; 
+    margin-bottom: 40px; 
+    margin-left: 13%;
+    width: 75%; 
+      overflow: auto;
+    font-size: 22px;
+    
+
+}
+
+
+.box1 {
+    background-color: #F2C6DE; 
+    margin-top: 5px;
+}
+
+.box2 {
+    background-color: #CDE4DE; 
+    margin-top: 30px;
+}
+
+
+.content {
+    float: left; 
+    width: 70%; 
+}
+
+
+.image-container {
+    float: right; 
+    width: 30%; 
+}
+
+
+.image {
+    max-width: 100%;
+    border-radius: 10px; 
+    margin-top: 50px;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Tracker</title>
+    <link rel="stylesheet" href="styles5.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>Mood Tracker</h1>
+        <div class="mood-section">
+            <h2>Mood Selection</h2>
+            <select id="mood-select">
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="excited">Excited</option>
+                <option value="calm">Calm</option>
+            </select>
+        </div>
+        <div style="position: absolute;left: 1000px;top: 100px;">
+            <h2>Date </h2>
+            <input type="date" name="date" id="date">
+        </div>
+        <div class="notes-section">
+            <h2>Note Taking</h2>
+            <textarea id="note-textarea" placeholder="Write your note here..."></textarea>
+        </div>
+        <div class="activity-section">
+            <h2>Activity Tracking</h2>
+            <input type="text" id="activity-input" placeholder="Enter activity">
+            <button style="position: relative;left: 350px;" id="add-activity-btn">Add Activity</button>
+            <ul id="activity-list"></ul>
+        </div>
+        <div class="food-section">
+            <h2>Food Tracking</h2>
+            <input type="text" id="food-input" placeholder="Enter food">
+            <button style="position: relative;left: 355px;" id="add-food-btn">Add Food</button>
+            <ul id="food-list"></ul>
+        </div>
+        <div class="visualization-section">
+            <h2>Visualization</h2>
+            <canvas id="mood-chart"></canvas>
+        </div>
+        <button style="position: relative;left: 370px;" id="save-btn">Save</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+<script>
+  document.addEventListener("DOMContentLoaded"), function() {
+    const moodSelect = document.getElementById("mood-select");
+    const noteTextarea = document.getElementById("note-textarea");
+    const activityInput = document.getElementById("activity-input");
+    const activityList = document.getElementById("activity-list");
+    const foodInput = document.getElementById("food-input");
+    const foodList = document.getElementById("food-list");
+    const timestamp = document.getElementById("timestamp");
+    const saveBtn = document.getElementById("save-btn");
+
+    // Add activity
+    document.getElementById("add-activity-btn").addEventListener("click", function() {
+        const activity = activityInput.value.trim();
+        if (activity !== "") {
+            const li = document.createElement("li");
+            li.textContent = activity;
+            activityList.appendChild(li);
+            activityInput.value = "";
+        }
+    });
+
+    // Add food
+    document.getElementById("add-food-btn").addEventListener("click", function() {
+        const food = foodInput.value.trim();
+        if (food !== "") {
+            const li = document.createElement("li");
+            li.textContent = food;
+            foodList.appendChild(li);
+            foodInput.value = "";
+        }
+    });
+
+    // Display current date/time
+    const currentDate = new Date();
+    timestamp.textContent = currentDate.toLocaleString();
+
+    // Save mood entry
+    saveBtn.addEventListener ("click"), function()
+     {
+        const mood = moodSelect.value;
+        const note = noteTextarea.value.trim()
+        const activities = Array.from(activityList.children).map(li => li.textContent);
+        const foods = Array.from(food);
+     }
+    }
+</script>
+</html>
+    
